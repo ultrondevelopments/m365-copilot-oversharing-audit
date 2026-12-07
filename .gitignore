@@ -1,0 +1,14 @@
+# Ignore generated audit reports (keep examples/ tracked)
+*.csv
+!examples/*.csv
+copilot-oversharing-report.csv
+copilot-oversharing-summary.md
+output/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
